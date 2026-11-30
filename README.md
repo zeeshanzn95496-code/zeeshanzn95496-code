@@ -8,10 +8,6 @@
   <b>Frontend Developer | Computer Science Student</b>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zeeshanzn95496-code&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile Views" />
-</p>
-
 ---
 
 ### 🚀 About Me
@@ -29,18 +25,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,php,c,cpp,git,github,vscode&theme=dark" alt="Tech Stack" />
 </p>
 
----
-
-### 📌 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Project Name 1](#)** | Brief one-line description of what the project solves. | `HTML` `CSS` `JavaScript` |
-| **[Project Name 2](#)** | Brief one-line description of your React or full-stack app. | `React` `Node.js` |
-
-*(Tip: Replace the `#` links and descriptions above with your top pinned repositories!)*
-
----
 
 ### 📊 GitHub Statistics
 
@@ -54,23 +38,3 @@
 </p>
 
 ---
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zeeshanzn95496-code&theme=github-compact&hide_border=true" alt="Contribution Graph" />
-</p>
-
----
-
-### 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/zeeshanzn95496-code" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Made with 💻 by <b>Shaikh Zeeshan</b></sub>
-</p>
