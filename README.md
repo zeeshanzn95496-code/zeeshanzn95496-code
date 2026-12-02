@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shaikh Zeeshan</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=1000&color=58A6FF¢er=true&vCenter=true&width=750&height=55&lines=Frontend+Developer;2nd+Year+CSE+%40+MGM+JNEC;Building+%26+Learning+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Frontend+Developer;2nd+Year+CSE+%40+MGM+JNEC;Building+%26+Learning+Every+Day" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -36,10 +36,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=zeeshanzn95496-code&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zeeshanzn95496-code&theme=github-compact&hide_border=true&area=true" alt="Contribution Graph" />
 </p>
 
 ---
