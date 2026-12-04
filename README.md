@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm Shaikh Zeeshan</h1>
+<h1 align="center">Shaikh Zeeshan</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Frontend+Developer;2nd+Year+CSE+%40+MGM+JNEC;Building+%26+Learning+Every+Day" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <b>Frontend Developer | Computer Science Student</b>
+  <b>Computer Science Student</b>
 </p>
 
 ---
