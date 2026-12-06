@@ -38,18 +38,7 @@
 
 <a href="https://github.com/zeeshanzn95496-code">GitHub</a>
 
-## Activity
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=zeeshanzn95496-code&theme=satan" alt="zeeshanzn95496-code contribution activity" />
-</p>
+<p align="center"> shaikh zeeshan </p>
 
-<p align="center"><sub>shaikh zeeshan </p>
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zeeshanzn95496-code&show_icons=true&theme=satan&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeeshanzn95496-code&layout=compact&theme=satan&hide_border=true" alt="Top Languages" />
-</p>
 
