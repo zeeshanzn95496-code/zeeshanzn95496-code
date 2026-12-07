@@ -36,9 +36,6 @@
   <img src="https://www.gitskins.com/api/section/social?username=zeeshanzn95496-code&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334080340%3Fv%3D4" alt="zeeshanzn95496-code social visual" />
 </p>
 
-<a href="https://github.com/zeeshanzn95496-code">GitHub</a>
 
-
-<p align="center"> shaikh zeeshan </p>
 
 
