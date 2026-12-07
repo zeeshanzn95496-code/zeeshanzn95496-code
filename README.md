@@ -14,7 +14,6 @@
 
 > Building useful things and learning in public.
 
-- 👥 **4** followers · **3** following
 
 *Small, useful work over vague claims.*
 
