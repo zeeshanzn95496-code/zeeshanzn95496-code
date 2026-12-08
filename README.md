@@ -5,9 +5,6 @@
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=zeeshanzn95496-code"><img src="https://www.gitskins.com/api/section/hero?username=zeeshanzn95496-code&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334080340%3Fv%3D4" alt="zeeshanzn95496-code hero visual" /></a>
 </p>
-
-<p><b>Frontend or full-stack engineer</b></p>
-
 </div>
 
 ## About
