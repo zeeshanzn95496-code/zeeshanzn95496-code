@@ -20,11 +20,6 @@
   <img src="https://www.gitskins.com/api/section/stack?username=zeeshanzn95496-code&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334080340%3Fv%3D4" alt="zeeshanzn95496-code stack visual" />
 </p>
 
-## Selected work
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=zeeshanzn95496-code&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334080340%3Fv%3D4" alt="zeeshanzn95496-code projects visual" />
-</p>
 
 ## Let’s connect
 
