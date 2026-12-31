@@ -25,4 +25,3 @@
 
 <a href="https://github.com/zeeshanzn95496-code">GitHub</a>
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
